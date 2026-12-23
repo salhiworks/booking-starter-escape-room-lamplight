@@ -1,0 +1,26 @@
+{
+  "photos": [
+    {"name": "room", "master": "room", "ratio": "2688:1520", "width": 2400, "widths": [900, 1500, 2400], "quality": 47},
+    {"name": "room-dark", "master": "room-dark", "ratio": "2688:1520", "width": 2400, "widths": [900, 1500, 2400], "quality": 47},
+    {"name": "lock-body", "master": "lock-body", "ratio": "2079:813", "width": 900, "widths": [450, 900], "alpha": true, "pad": 0, "quality": 60},
+    {"name": "lock-shackle", "master": "lock-shackle", "ratio": "1697:1024", "width": 760, "widths": [380, 760], "alpha": true, "pad": 0, "quality": 60},
+    {"name": "drawer-1", "master": "drawer-1", "ratio": "2648:320", "width": 2000, "widths": [1200, 2000], "quality": 52},
+    {"name": "drawer-2", "master": "drawer-2", "ratio": "2648:291", "width": 2000, "widths": [1200, 2000], "quality": 52},
+    {"name": "drawer-3", "master": "drawer-3", "ratio": "2648:285", "width": 2000, "widths": [1200, 2000], "quality": 52},
+    {"name": "drawer-4", "master": "drawer-4", "ratio": "2648:277", "width": 2000, "widths": [1200, 2000], "quality": 52},
+    {"name": "drawer-5", "master": "drawer-5", "ratio": "2648:285", "width": 2000, "widths": [1200, 2000], "quality": 52},
+    {"name": "holder", "master": "holder", "ratio": "1898:658", "width": 900, "widths": [900], "quality": 60},
+    {"name": "pull", "master": "pull-cut", "ratio": "1748:826", "width": 320, "widths": [160, 320], "alpha": true, "pad": 0, "quality": 60},
+    {"name": "sheet", "master": "sheet-cut", "ratio": "1989:1287", "width": 1600, "widths": [900, 1600], "alpha": true, "pad": 0, "quality": 52},
+    {"name": "hands", "master": "hands", "ratio": "16:9", "width": 1800, "widths": [800, 1300, 1800]},
+    {"name": "barometer", "master": "barometer-cut", "ratio": "1963:2011", "width": 1100, "widths": [600, 1100], "alpha": true, "pad": 0, "quality": 55},
+    {"name": "candle-top", "master": "candle-top", "ratio": "372:965", "width": 372, "widths": [190, 372], "alpha": true, "pad": 0, "quality": 62},
+    {"name": "candle-base", "master": "candle-base", "ratio": "903:1530", "width": 720, "widths": [450, 720], "alpha": true, "pad": 0, "quality": 58},
+    {"name": "door", "master": "door", "ratio": "3:4", "width": 1100, "widths": [600, 800, 1100]},
+    {"name": "put-out", "master": "put-out", "ratio": "2688:1520", "width": 1800, "widths": [800, 1300, 1800]},
+    {"name": "put-out-dark", "master": "put-out-dark", "ratio": "2688:1520", "width": 1800, "widths": [800, 1300, 1800], "quality": 46},
+    {"name": "close", "master": "close", "ratio": "3:4", "width": 1100, "widths": [600, 800, 1100], "quality": 46},
+    {"name": "map", "master": "map", "ratio": "2688:1520", "width": 1600, "widths": [800, 1200, 1600], "quality": 46},
+    {"name": "chest", "master": "chest", "ratio": "4:3", "width": 1000, "widths": [600, 1000]}
+  ]
+}
